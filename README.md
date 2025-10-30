@@ -6,7 +6,7 @@
 **Game of Thrones** is a fantasy TV series based on *A Song of Ice and Fire* by George R.R. Martin.  
 It’s set in the fictional continents of **Westeros** and **Essos**, where noble families fight for control of the **Iron Throne**.
 
-## Main Plot Points
+## The main plot points
 1. **The Iron Throne**  
    The Seven Kingdoms are torn apart as rival houses (like *Stark*, *Lannister*, and *Targaryen*) compete for power.  
 2. **The North**  
@@ -27,7 +27,7 @@ It’s set in the fictional continents of **Westeros** and **Essos**, where nobl
 
 
 ## Themes
-- **Power and Betrayal** — Alliances shift constantly.  
+- **Power and Betrayal** — Alliances shift constantly. 
 - **Honor vs. Survival** — Noble ideals often lead to tragic ends.  
 - **Family and Loyalty** — Blood ties define much of the conflict.  
 - **Fantasy and Fate** — Dragons, prophecy, and destiny shape the world.
